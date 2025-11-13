@@ -1,17 +1,35 @@
 # ITE130
 
-Jag har börjat lära mig grunderna i hur man skapar en hemsida, och jag har använt Visual Studio Code som verktyg. Jag har lärt mig:
+Steg 1: Ladda ner och installera
+Gå till https://code.visualstudio.com
 
-Hur man skapar nya filer i programmet, till exempel HTML-filer som används för att bygga webbsidor.
+Klicka på knappen som säger "Download for Windows" (eller Mac/Linux om du har det)
 
-Hur man installerar och använder extensions (tillägg) i Visual Studio Code för att göra arbetet enklare, till exempel för att få färgkodning eller hjälp med kod.
+När filen laddats ner, dubbelklicka på den
 
-Hur HTML är uppbyggt med viktiga delar som <html>, <head> och <body>:
+Följ instruktionerna: klicka "Next", "Next", "Install"
 
-<html> är själva ramen för sidan.
+När det är klart, klicka "Finish"
 
-<head> innehåller information om sidan, som titel och länkar till CSS.
+Steg 2: Starta VS Code
+Öppna programmet från Start-menyn eller skrivbordet
 
-<body> är där innehållet på sidan visas, som text, bilder och menyer.
+Du ser nu ett fönster med menyer till vänster och en stor tom yta i mitten
 
-Jag har också lärt mig hur man skapar en rubriker, samt paragrafer och andra grundläggande element i HTML.
+Steg 3: Installera tillägg (extensions)
+Klicka på ikonen med fyra rutor till vänster (Extensions)
+
+Skriv t.ex. . "Lorem Ipsum" i sökrutan
+
+Klicka på "Install" på det tillägget du vill ha
+
+
+Steg 4: Skapa en mapp för ditt projekt
+Klicka på "File" > "Open Folder"
+
+Skapa en ny mapp, t.ex. . "MinKod"
+
+Välj mappen och klicka "Open"
+
+Steg 5: Skapa en fil och skriv kod
+Klicka på "New File"
